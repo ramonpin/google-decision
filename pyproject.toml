@@ -1,0 +1,28 @@
+[project]
+name = "decision"
+version = "0.1.0"
+description = "Ejemplo de uso de la API Decisions de Google GenAI"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-genai>=3.2.0",
+]
+
+[project.scripts]
+decision = "decision.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
+]
