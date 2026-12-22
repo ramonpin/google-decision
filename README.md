@@ -1,4 +1,4 @@
-# decision
+# Google Decision
 
 Ejemplo mínimo de uso de la API Decisions de Google GenAI (`google-genai`).
 
